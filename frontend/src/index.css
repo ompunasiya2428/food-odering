@@ -1,0 +1,42 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+width:100%;
+min-height:100vh;
+font-family:Arial, Helvetica, sans-serif;
+background:#f5f5f5;
+overflow-x:hidden;
+transition:0.3s;
+}
+
+a{
+text-decoration:none;
+}
+
+button{
+cursor:pointer;
+border:none;
+}
+
+/* DARK MODE */
+
+.dark-mode{
+background:#121212;
+color:#fff;
+}
+
+.dark-mode .food-card{
+background:#1e1e1e !important;
+color:#fff;
+box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+.dark-mode input{
+background:#2a2a2a;
+color:#fff;
+border:1px solid #555;
+}
